@@ -1,0 +1,69 @@
+
+	* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 34, 56);
+    font-family: Arial, Helvetica, sans-serif;
+    color:azure;
+}
+
+header {
+    background-color: #094d6d;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    color: white;
+}
+
+/* Duas colunas flutuando uma ao lado da outra */
+nav {
+    float: left;
+    width: 15%;
+    background: #fff;
+    padding: 20px;
+}
+
+article {
+    float: left;
+    padding: 20px;
+    width: 85%;
+    background-color: #094d6d;
+}
+
+/* Formatação do menu */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Limpa o float após a seção */
+section::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+footer {
+    background-color: #293c4e;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+a {
+    color: rgb(248, 250, 118);
+}
+
+/* Layout responsivo - Muda para duas linhas até 600 pixels */
+@media (max-width: 480px) {
+
+    nav,
+    article {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
